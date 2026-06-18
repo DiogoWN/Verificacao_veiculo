@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificação de veículos</title>
+    <style>
+        body{
+            background-color: black;
+            color: white; 
+            font: normal 20pt Arial;
+        }
+    </style> 
+</head>
+<body>
+    <script>
+        var veiculo = window.prompt("Digite quantas rodas tem o seu veículo")
+
+        if(veiculo == 2){
+            document.write("Moto")
+        } else if (veiculo == 4){
+            document.write("Carro")
+        }else{
+            document.write("Veículo não existe!")
+        }
+    </script>
+</body>
+</html>
